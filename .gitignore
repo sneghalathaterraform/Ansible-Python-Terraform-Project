@@ -1,0 +1,23 @@
+# Terraform
+terraform-config/.terraform/
+terraform-config/.terraform.lock.hcl
+terraform-config/terraform.tfstate
+terraform-config/terraform.tfstate.backup
+terraform-config/*.tfvars
+
+# SSH keys
+*.pem
+*.key
+id_ed25519
+id_ed25519.pub
+
+# Python
+__pycache__/
+*.pyc
+
+# Ansible retry files
+*.retry
+
+# AWS credentials
+.aws/
+credentials
